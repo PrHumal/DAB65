@@ -1,0 +1,6 @@
+﻿Designator,Quantity,Comment (MPN),Footprint,LCSC Part #,Value
+SW1,1,1-1825955-4,TE_FSM_THT_5pin,C6032813,FSM7JH 9.5mm
+D2,1,L-934LID,LED_D3.0mm,C598464,L-934LID
+TP01,1,2.54-1*1P,DAB65_GND_Pin_1x01,C81276,"GND (THT, manual assembly)"
+TP24,1,2.54-1*1P,DAB65_GND_Pin_1x01,C81276,"GND (THT, manual assembly)"
+TP27,1,2.54-1*1P,DAB65_GND_Pin_1x01,C81276,"GND (THT, manual assembly)"

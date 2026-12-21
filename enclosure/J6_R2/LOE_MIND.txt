@@ -1,0 +1,47 @@
+DAB65 J6 – QIDI Plus5, ümardatud korpus R2 (ava muudatused)
+
+Välismõõt koos kaanega on endiselt 48 × 92 × 18 mm.
+Kõlarikattesse jääb 76 pilu mõõtudega 3 × 1,2 mm, neljal välimisel ringil. DAB+ kirja sügavus 0,40 mm. USB-C ava 10 × 4,5 mm ümardatud otstega; PCB, nupu ja LED-i asukoht XY-tasapinnas muutmata.
+
+AVADE MUUDATUSED
+- Kaabliava Ø3,0 mm (varem Ø4,0 mm). X=9,5 mm ja Y=92 mm endiselt; ava keskpunkt Z=5,5 mm (varem Z=9,0 mm), kõlaripoolsel küljel PCB suhtes. PCB alapind Z=8,0 mm, seega ava ülemine serv Z=7,0 mm ehk 1,0 mm plaadist allpool.
+- Kaane juhtkrae ja lukustus on muutmata; kaabliavaga ei ristu.
+- LED-i valgusava Ø2,6 mm (varem Ø3,6 mm), keskasend sama. Tavalise Ø3 mm LED-i korpus jääb ava taha; läbi 2,6 mm ava see ei ulatu.
+- Kruvikeeraja pilu laius endiselt 7,0 mm, kõrgus 0,6 mm (varem 1,2 mm). Ümarad nurgad R0,25 mm. Sobib õhukese lapiku otsaga, kasutusjõudu tuleb kontrollida tegelikul prindil.
+- Kaabli tegelik välisläbimõõt koos isolatsiooniga peab jääma alla 3,0 mm, arvestades printimise tolerantsi.
+
+ÜMARDATUD VÄLISSERVAD
+- Korpuse esipinna/põhja ja kaane välispinna kogu perimeetrile on lisatud
+  R1,2 mm sujuv üleminek külgseinale. Vastu printimisalust algab serv
+  0,7 mm 45° kaldservaga; ümarduse üleminek külgseinale lõpeb ligikaudu
+  1,20 mm kõrgusel prindialusest.
+- Selline profiil piirab uue välisserva väljapoole laienemist kuni
+  0,2 mm 0,2 mm kihi kohta. Uus ümardus ei vaja eraldi toestust.
+- Olemasolev 3 mm raadius horisontaalplaani neljas nurgas on alles.
+- Sisemised kinnitusmõõdud ja kaane liitepind on muutmata,
+  välja arvatud kitsam kruvikeeraja avamispilu.
+- Mõlemad täismudeli STL-id ja klõpsu proovikehad on suletud manifold-meshid.
+  Mõlemad STEP-detailid koosnevad ühest kehtivast tahkisest.
+  Füüsilist printimist ei ole siin tehtud.
+
+KAANE KINNITUS
+- Kaane juhtkrae ulatub 5,0 mm korpuse sisse (varem 1,2 mm), külgede nimivahe 0,25 mm.
+- Kaane pikkadel külgedel on kokku neli painduvat klõpslukku (2 kummalgi küljel); klapi laius 5,0 mm, reliefpilud 1,2 mm.
+- Klõpsu nimiline haakumine korpuse seinaga 0,40 mm. Korpuse sees olevates süvendites jääb sisestatud hook'i taha nimivaru 0,15 mm ning välisseina jääkpaksus 0,95 mm. Haakide kaldpinnad võimaldavad nii sisestamist kui vabastamist.
+- USB-C kohal on krael eraldi õhendatud koht, et pesaava ei jääks krae taha.
+- Kaabli otsa (eraldi kaablist) servas on 7,0 mm laiune ja 0,6 mm kõrge lapiku kruvikeeraja avamispilu. Kasuta ca 3–5 mm laiust ja alla 0,6 mm paksust lapikut otsa ning kergelt keera/pööra kaant üles. Ära suru kruvikeerajat jõuga sisemusse.
+- Enne kõigi korpuste printimist proovi lukustuse väikseid testdetaile. Need on tegelikust kaane/korpuse geomeetriast lõigatud, sama printimissuunaga. Täismahus korpuse seinte painduvus võib erineda.
+
+PRINTIMINE
+- QIDI Plus5 standardse 0,4 mm düüsiga; soovitus 0,2 mm kihid.
+- Korpuse STL on esipind all, avatud külg üles. Kaane STL on juba pööratud välispind vastu alust, krae üles. STEP-failidel on koostuasend.
+- PETG on klõpsude korduvaks avamiseks mõistlik lähtevalik. Slicer'i eelvaates kontrolli kirja süvendit, pilusid, klõpsude kaldpindu ning USB-C ja kaabli avade sildamist. Klõpsude vahelisse pilusse ei tohi jääda toematerjali. Esimesel katsel kontrolli sobivust enne PCB paigaldamist.
+- Kõik neli STL-faili on suletud manifold-meshid. STEP-i kest ja kaas on kehtivad tahkised; kinnises asendis nende ristumismaht on 0 mm³. Klõpsude tegelikku avamisjõudu, materjali elastsust, tolerantsi ja printimist ei ole füüsiliselt katsetatud.
+
+FAILID
+DAB65_radio_shell.step/stl – korpuse kest.
+DAB65_radio_lid.step/stl – kaas.
+DAB65_radio_case_mockup.step – raadiokorpuse koost koos komponentide ligikaudsete ümbristega.
+DAB65_two_boxes_concept.step – patareikarbi ja raadio koostu kontseptsioon.
+DAB65_snap_test_shell.stl & DAB65_snap_test_lid.stl – väikesed klõpsu proovikehad.
+PNG ja SVG – vaated; build_case.py – CadQuery lähtekood.

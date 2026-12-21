@@ -1,0 +1,8 @@
+KiCad source SHA256: e43d2a5e024ff6d9abb7fbcff7ee5baf75e79f77a923c33a6be1cef3d07a8fd0
+PASS: 135 placements, 433 pad/hole centers; maximum position error 0 mm; plated drill sizes match.
+PASS: schematic nets match 368 EAGLE contactrefs; normalized pad networks match 345 J6 connected KiCad pads.
+PASS tracks {'1': 782, '16': 317, '2': 179, '15': 174} total 1452 vias 186 zone(s) 1
+PASS 27 top testpoints, 24 x 1.5/0.6 mm and three 1.7/1.0 GND; 19 mm speaker hole; 44 x 88 mm board.
+LIMITATION: Native Fusion import, DRC and repour not run; frozen J6 Gerbers remain authoritative. USB-C plated slots preserved in Fusion package slot representation.
+PASS: KiCad EAGLE importer reads new board successfully, 4 copper layers, 135 footprints, 1638 total routed items, top/inner/bottom counts preserved.
+Import layer counts: Counter({('PCB_TRACK', 'F.Cu'): 782, ('PCB_TRACK', 'B.Cu'): 317, ('PCB_VIA', 'F.Cu'): 186, ('PCB_TRACK', 'In1.Cu'): 179, ('PCB_TRACK', 'In2.Cu'): 174})

@@ -1,0 +1,6 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+Assembled interference volume (mm³): 0.0
+Grille slots: 76 shell valid: True lid valid: True
+Cable hole Ø3.0, center z=5.5; upper edge 1.0 mm below PCB bottom; no nominal interference.
+LED aperture Ø2.6; screwdriver notch 7 x 0.6 mm.

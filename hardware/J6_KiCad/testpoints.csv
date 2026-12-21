@@ -1,0 +1,28 @@
+﻿Ref,PCB märgend,Net,Külg,X mm (F.Cu vaade),Y mm,Tüüp,Pad diam mm,Puur mm,Mida kontrollida
+TP01,GND,GND,F,33.5,7.0,header,1.7,1,"Mõõtmise ühine maa, toiteploki lähistel."
+TP02,VBAT,VBAT,F,29.5,12.5,signal,1.5,0.6,"3 AA otse pärast ferriiti; u 3–4,8 V koormusel."
+TP03,VBUS,USB_VBUS,F,6.5,33.0,signal,1.5,0.6,USB 5 V enne toitevalikut.
+TP04,BST5,BOOST_5V,F,36.5,6.5,signal,1.5,0.6,"Patarei tõstemuunduri väljund, u 5,06 V."
+TP05,5V,5V,F,29.5,30.5,signal,1.5,0.6,"Valitud süsteemi toide, u 5 V."
+TP06,3V3,3V3,F,41.5,17.0,signal,1.5,0.6,"ESP32 ja Si4684 I/O toide, u 3,3 V."
+TP07,1V8,1V8,F,29.5,8.5,signal,1.5,0.6,"Si4684 core/memory toide, u 1,8 V."
+TP08,BSTEN,BOOST_EN,F,32.5,53.0,signal,1.5,0.6,"Boost lubamine; patareiga töö ajal kõrge, väljalülitatuna madal."
+TP09,CLR,POWER_CLR_N,F,21.5,54.0,signal,1.5,0.6,Toiteluku aktiivmadal väljalülituskäsk.
+TP10,PB,PB_RAW,F,18.0,53.5,signal,1.5,0.6,"Nupu sisend, vajutamisel madal."
+TP11,BATAD,BAT_SENSE,F,17,48,signal,1.5,0.6,"ESP32 ADC umbes VBAT/3, ainult sisselülitatuna."
+TP12,EN,EN,F,42.0,76.5,signal,1.5,0.6,"ESP32 EN, töö ajal kõrge, resetil madal."
+TP13,BOOT,BOOT,F,24.5,53.5,signal,1.5,0.6,"GPIO0, bootloaderi sisenemisel reseti ajal madal."
+TP14,TX,UART_TX,F,20,48,signal,1.5,0.6,"ESP32 UART TX, 3,3 V loogika."
+TP15,RX,UART_RX,F,12.0,51.0,signal,1.5,0.6,"ESP32 UART RX, 3,3 V loogika."
+TP16,RST,RESET,F,18.5,6.5,signal,1.5,0.6,"Si4684 RSTB, resetil madal, tööl kõrge."
+TP17,IRQ,INTB,F,18.0,10.5,signal,1.5,0.6,Si4684 aktiivmadal katkestus.
+TP18,CS,RADIO_CS,F,20.5,10.5,signal,1.5,0.6,"Si4684 SPI kiibivalik, aktiivmadal."
+TP19,SCLK,RADIO_SCLK,F,23.5,9.5,signal,1.5,0.6,Si4684 SPI kell.
+TP20,MOSI,RADIO_MOSI,F,26.5,11.0,signal,1.5,0.6,SPI andmed ESP32-st Si4684-sse.
+TP21,MISO,GPIO16_MISO,F,27.5,52.0,signal,1.5,0.6,"SPI andmed Si4684-st ESP32-sse, ESP32 pool R4 takistit."
+TP22,AMPEN,AMP_EN,F,6.0,52.5,signal,1.5,0.6,"Võimendi lubamine, kõrge = töötab."
+TP23,AIN,AMP_IN,F,9.5,48.0,signal,1.5,0.6,Helivõimendi analoogsisend pärast sidestuskondensaatorit.
+TP24,GND,GND,F,4,48,header,1.7,1,Teine mõõtemaa heliahela/ESP32 lähedal.
+TP25,VA,VA,F,5.5,22.0,signal,1.5,0.6,"Si4684 analoogtoide pärast ferriiti, 1,8 V."
+TP26,DACREF,DACREF,F,11.0,32.0,signal,1.5,0.6,Si4684 DAC referentspinge.
+TP27,GND,GND,F,2.5,23.0,header,1.7,1,Mõõtemaa Si4684 lähedal.

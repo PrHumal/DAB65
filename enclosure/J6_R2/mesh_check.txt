@@ -1,0 +1,4 @@
+DAB65_radio_lid.stl: 4230 triangles, watertight, volume 7789.07 mm³, extents (48.0, 92.0, 6.5) mm
+DAB65_radio_shell.stl: 34128 triangles, watertight, volume 12459.66 mm³, extents (48.0, 92.0, 16.5) mm
+DAB65_snap_test_lid.stl: 564 triangles, watertight, volume 254.24 mm³, extents (8.0, 16.0, 6.5) mm
+DAB65_snap_test_shell.stl: 244 triangles, watertight, volume 531.86 mm³, extents (8.0, 16.0, 16.5) mm

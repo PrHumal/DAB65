@@ -1,0 +1,12 @@
+{
+  "folders": [
+    {"name": "DAB65 Firmware (PlatformIO)", "path": "firmware"},
+    {"name": "DAB65 Hardware", "path": "hardware"},
+    {"name": "DAB65 Enclosure", "path": "enclosure"}
+  ],
+  "settings": {
+    "git.openRepositoryInParentFolders": "always",
+    "files.exclude": {"**/.pio": true, "**/__pycache__": true}
+  },
+  "extensions": {"recommendations": ["platformio.platformio-ide", "ms-vscode.cpptools"]}
+}

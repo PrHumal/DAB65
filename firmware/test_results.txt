@@ -1,0 +1,225 @@
+PASS: button debounce/double/10-second boot hold/long press/confirmation/wrap, LED PWM, ramp, IP octet blink, service-list bounds
+
+DAB65 headless / J6-R3 (DAB+ + optional Wi-Fi)
+[NVS] volume=48, saved station=none
+[WiFi] 0 saved network(s); radio is off until double press.
+[SI4684] firmware 5.0.5
+[DAB] no saved station: press button to search
+[STATE] waiting for button
+[STATE] tuning
+[SCAN] 5A
+[STATE] reading ensemble
+[STATE] acquiring audio
+[STATE] playing
+[PLAY] 5A station-100 SID=00000064 component=00000001 96 kbps 48000 Hz FIC=95 CNR=18
+[WiFi] WPS push-button pairing
+[WiFi] WPS PBC: press your router's WPS button; 25 second limit.
+[WiFi] Provisioning AP
+[WiFi] open AP 'dab65-123456', http://192.168.4.1/ ; 5 minute time limit
+[WiFi] Off
+[VOL] ramp started; press again to confirm
+[VOL] confirmed: 56 / 63
+[STATE] acquiring audio
+[STATE] playing
+[PLAY] 5A station-101 SID=00000065 component=00000002 96 kbps 48000 Hz FIC=95 CNR=18
+[STATE] tuning
+[SCAN] 5B
+[STATE] reading ensemble
+[STATE] acquiring audio
+[STATE] playing
+[PLAY] 5B station-110 SID=0000006E component=00000001 96 kbps 48000 Hz FIC=95 CNR=18
+[STATE] tuning
+[SCAN] 5C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 5D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 6A
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 6B
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 6C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 6D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 7A
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 7B
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 7C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 7D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 8A
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 8B
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 8C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 8D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 9A
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 9B
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 9C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 9D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 10A
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 10B
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 10C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 10D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 11A
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 11B
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 11C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 11D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 12A
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 12B
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 12C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 12D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 13A
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 13B
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 13C
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 13D
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 13E
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 13F
+[STATE] reading ensemble
+[STATE] tuning
+[SCAN] 5A
+[STATE] reading ensemble
+[STATE] acquiring audio
+[STATE] playing
+[PLAY] 5A station-100 SID=00000064 component=00000001 96 kbps 48000 Hz FIC=95 CNR=18
+[DAB] signal lost; remain on saved station
+[STATE] waiting for SAME station
+[STATE] tuning
+[RESTORE] 5A
+[STATE] reading ensemble
+[STATE] waiting for SAME station
+[STATE] tuning
+[RESTORE] 5A
+[STATE] reading ensemble
+[STATE] waiting for SAME station
+[STATE] tuning
+[RESTORE] 5A
+[STATE] reading ensemble
+[STATE] acquiring audio
+[STATE] playing
+[PLAY] 5A station-100 SID=00000064 component=00000001 96 kbps 48000 Hz FIC=95 CNR=18
+[WiFi] Off
+[STATE] standby
+[POWER] assert GPIO26; battery supply should switch off
+[POWER] rail still present; USB/software standby
+[NVS] volume=56, saved station=5A
+[STATE] boot
+[SI4684] firmware 5.0.5
+[STATE] tuning
+[RESTORE] 5A
+[STATE] reading ensemble
+[STATE] waiting for SAME station
+[STATE] tuning
+[RESTORE] 5A
+[STATE] reading ensemble
+[STATE] waiting for SAME station
+[STATE] acquiring audio
+[STATE] playing
+[PLAY] 5A station-101 SID=00000065 component=00000002 96 kbps 48000 Hz FIC=95 CNR=18
+[WiFi] 1 saved network(s); radio is off until double press.
+[WiFi] startup reset skipped: no valid held button / battery
+[WiFi] Off
+[WiFi] saved Wi-Fi networks cleared
+[STATE] boot
+[SI4684] CTS timeout
+[SI4684] command 0x01 failed
+[ERROR] Si4684 boot/firmware; short press retries boot
+[STATE] radio error
+PASS: cold start, manual scan, audio-only station stepping, wrap, NVS volume/station, same-station retry, standby, failure
+[WiFi] 0 saved network(s); radio is off until double press.
+[WiFi] WPS push-button pairing
+[WiFi] WPS PBC: press your router's WPS button; 25 second limit.
+[WiFi] Provisioning AP
+[WiFi] open AP 'dab65-123456', http://192.168.4.1/ ; 5 minute time limit
+[WiFi] Scanning
+[WiFi] Connecting
+[WiFi] trying network '<>&"'
+[WiFi] Connecting
+[WiFi] trying network 'Home'
+[WiFi] Connected
+[WiFi] address http://192.168.1.55/ or http://dab65-123456.local/
+[WiFi] Off
+[WiFi] Scanning
+[WiFi] WPS push-button pairing
+[WiFi] WPS PBC: press your router's WPS button; 25 second limit.
+[WiFi] Provisioning AP
+[WiFi] open AP 'dab65-123456', http://192.168.4.1/ ; 5 minute time limit
+[WiFi] Off
+[WiFi] Off
+[WiFi] saved Wi-Fi networks cleared
+[WiFi] WPS push-button pairing
+[WiFi] WPS PBC: press your router's WPS button; 25 second limit.
+[WiFi] Connecting
+[WiFi] WPS network saved
+[WiFi] Connected
+[WiFi] address http://192.168.1.55/ or http://dab65-123456.local/
+[WiFi] Off
+[WiFi] Off
+[WiFi] saved Wi-Fi networks cleared
+[WiFi] WPS push-button pairing
+[WiFi] WPS PBC: press your router's WPS button; 25 second limit.
+[WiFi] Provisioning AP
+[WiFi] open AP 'dab65-123456', http://192.168.4.1/ ; 5 minute time limit
+[WiFi] Off
+PASS: Wi-Fi WPS/timeout/credential save/IP blink, AP/auth forms/SSID escaping, strongest known network, LAN guard, reset
+PASS: Wi-Fi/WPS mock code under address and undefined-behavior sanitizers (leak detection disabled).

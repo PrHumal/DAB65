@@ -1,0 +1,27 @@
+Vias: 186 centers in SMD pads: 0 paste exposed: 0
+Drill/via diameter counts Counter({(0.3, 0.5): 164, (0.3, 0.6): 22})
+/GND length 147.96 by layer {'F.Cu': 105.91, 'B.Cu': 6.89, 'In1.Cu': 12.85, 'In2.Cu': 22.31} min-width 0.15 vias 45
+/VBAT length 102.2 by layer {'F.Cu': 45.96, 'B.Cu': 56.24} min-width 0.15 vias 5
+/CABLE_VBAT length 5.5 by layer {'F.Cu': 5.5} min-width 0.8 vias 0
+/CABLE_GND length 4.4 by layer {'F.Cu': 4.4} min-width 0.8 vias 0
+/BOOST_5V length 25.75 by layer {'F.Cu': 12.64, 'B.Cu': 13.11} min-width 0.15 vias 2
+/USB_VBUS length 104.89 by layer {'F.Cu': 52.05, 'B.Cu': 52.84} min-width 0.15 vias 6
+/5V length 95.28 by layer {'F.Cu': 20.75, 'B.Cu': 74.52} min-width 0.15 vias 5
+/3V3 length 235.09 by layer {'F.Cu': 133.22, 'B.Cu': 61.5, 'In1.Cu': 40.37} min-width 0.15 vias 12
+/1V8 length 66.98 by layer {'F.Cu': 37.88, 'B.Cu': 29.1} min-width 0.15 vias 5
+/VA length 13.33 by layer {'F.Cu': 13.33} min-width 0.15 vias 0
+/SW length 8.92 by layer {'F.Cu': 8.92} min-width 0.15 vias 0
+/SW_BUCK length 2.5 by layer {'F.Cu': 2.5} min-width 0.3 vias 0
+/SPK_P length 1.86 by layer {'F.Cu': 1.86} min-width 0.8 vias 0
+/SPK_N length 9.79 by layer {'F.Cu': 9.68, 'B.Cu': 0.11} min-width 0.4 vias 1
+/USB_DP length 22.91 by layer {'F.Cu': 13.13, 'In1.Cu': 9.78} min-width 0.15 vias 2
+/USB_DM length 18.45 by layer {'F.Cu': 9.67, 'B.Cu': 4.06, 'In1.Cu': 4.72} min-width 0.15 vias 3
+/ANT length 22.38 by layer {'F.Cu': 4.59, 'In1.Cu': 17.8} min-width 0.15 vias 2
+/VHFI length 11.89 by layer {'F.Cu': 8.61, 'In2.Cu': 3.28} min-width 0.15 vias 2
+/RF_SER length 4.09 by layer {'F.Cu': 4.09} min-width 0.15 vias 0
+/XTALI length 4.59 by layer {'F.Cu': 1.94, 'In1.Cu': 2.64} min-width 0.15 vias 2
+/XTALO length 5.1 by layer {'F.Cu': 5.1} min-width 0.15 vias 0
+/DACREF length 29.0 by layer {'F.Cu': 2.66, 'B.Cu': 5.84, 'In2.Cu': 20.51} min-width 0.15 vias 2
+5V raja pikkus laiuse järgi (mm): 0,15: 4,47; 0,20: 12,63; 0,25: 5,48; 0,30: 4,51; 0,40: 6,40; 0,50: 1,86; 0,65: 0,05; 0,80: 0,99; 1,00: 9,94; 1,50: 48,94.
+SPK_P: 0,80 mm kogu 1,86 mm pikkuses. SPK_N: 0,40:1,69; 0,45:0,12; 0,50:3,95; 0,60:2,30; 0,80:1,73.
+Kontrollitud marsruutide via puuravade kokkupuude SMD jootepastapadjakestega: 0 (kooskõlas sama võrgu padja kuju testiga).
