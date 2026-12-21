@@ -1,30 +1,78 @@
-# DAB65 — ühe nupuga, ekraanita DAB+ raadio
+# DAB65 J6 — ekraanita ühe nupuga DAB+ raadio
 
-PE5PVB [SI4684-DAB-Receiver](https://github.com/PE5PVB/SI4684-DAB-Receiver) põhjal loodud eraldi riistvaravariant. Originaalkoodi juurkataloogi ei muudeta. DAB65 J6: ESP32-WROOM-32E-N4, Si4684-A10, 3×AA, PAM8302, MAX16150, USB-C, üks nupp ja PWM LED. FM ja LCD jäetud ära. Wi-Fi/WPS, mitme võrgu salvestus, IP lõpp LED-iga ja veebiliides.
+DAB65 on eraldi riistvara- ja tarkvaravariant, mis põhineb PE5PVB [SI4684-DAB-Receiver](https://github.com/PE5PVB/SI4684-DAB-Receiver) projektil. Eesmärk oli luua lihtsa kasutusega kaasaskantav DAB+ raadio ilma ekraanita: juhtimine käib ühe nupu ja LED-i abil, heli tuleb sisseehitatud võimendist ja kõlarist.
 
-## Aktiivsed failid
+See repositoorium koondab J6 riistvara, püsivara, korpuse ning ehituse ja kontrollimise materjalid ühte eraldi projekti.
 
-| Kataloog | Otstarve |
+## Tehtud tööd
+
+### Riistvara — J6
+
+- Kavandati 44 × 88 mm neljakihiline trükkplaat ESP32-WROOM-32E-N4 ja Si4684-A10 DAB-vastuvõtja ümber.
+- Lisati ühe nupu juhtimine, PWM-oleku-LED, PAM8302 helivõimendi, USB-C ühendus ja toiteahelad.
+- Lisati 27 testpunkti ning eraldi mõõtepunktide ja prototüübi kontrollimise dokumentatsioon.
+- Säilitati valmistamiseks koostatud Gerberid, BOM, CPL ja muu J6 tootmismaterjal. Tootmisfailid on projekti külmutatud lähteversioon; neid ei ole selle repositooriumi loomisel muudetud.
+- Lisati KiCadi lähtefailid ja nendega kaasas olnud ERC/DRC kontrollraportid.
+
+### Skeem ja Fusioni failid
+
+- Koostati viieleheline loetav J6 skeem ning J6 paigutusest uuesti loodud Fusion Electronicsi/EAGLE-vormingus skeemi- ja plaadifailid (R4).
+- Kontrolliti automaatselt komponentide paigutuse ja padjakeskmete vastavust, netlisti ja padjade ühendusi ning nelja vasekihi rajastuse arve.
+- Kontrolliti, et Fusioni plaadifail avaneb KiCadi EAGLE-importijaga.
+- Fusioni enda ERC/DRC ja vasealade lõplikku ümberarvutust ei ole kinnitatud. Seetõttu on tootmisetaloniks endiselt J6 KiCadi tootmispakett, mitte Fusioni R4 failid.
+
+### Püsivara
+
+- Valmis ESP32 PlatformIO püsivara ühe nupuga juhtimiseks, DAB+ jaamade valimiseks ja helitugevuse reguleerimiseks.
+- Lisati oleku-LED-i mustrid ja Wi-Fi funktsioonid: salvestatud võrgud, WPS PBC, ajutine seadistustugijaam ning veebiliides.
+- Lisati automaatne väljalülitus, seadete püsimällu salvestamine ja aku pinge lugemise tugi.
+- Lisati C++ mock-testid nupu, raadio olekute, Wi-Fi seadistuse ja veebiliidese loogika jaoks.
+- Püsivara kompileerus kohapeal PlatformIO Core 6.1.18 ja `espressif32` 6.10.0-ga ESP32 `esp32dev` sihtmärgile.
+
+### Korpus
+
+- Lisati J6 jaoks eraldi ümardatud korpuse ja kaane STEP/STL mudelid ning CadQuery lähtekood.
+- Lisati klõpsuluku proovikehad, eelvaated ja võrgusilma kontrolli tulemused.
+- Korpus on CAD-mudel; tegelikku sobivust plaadi, kõlari, nupu ja juhtmega tuleb füüsilisel prototüübil kontrollida.
+
+## Kontrollide seis ja piirangud
+
+- Kohalik ESP32 PlatformIO build: **läbitud**.
+- C++ mock-testid: varasem testiraport märgib need läbituks; neid ei käivitatud uuesti selles Windowsi keskkonnas, sest C++ kompilaator puudus.
+- GitHub Actions: püsivara kontrolli töövoog on lisatud. Kohaliku buildi järel käivitus GitHubis töövoog; selle lõpptulemus tuleb vaadata [Actionsi lehelt](https://github.com/PrHumal/DAB65/actions).
+- Füüsilist prototüüpi, RF-vastuvõttu, heli, tegelikku patareide tööaega ega automaatset väljalülitust pole siin kinnitatud. Need vajavad mõõtmisi päris plaadil.
+- Wi-Fi/WPS-i käitumine on mock-testidega simuleeritud; päris ruuteritega pole seda testitud.
+- Fusioni failid vajavad enne nende põhjal uute Gerberite tegemist Fusionis avamist ning Fusioni enda ERC/DRC ja vasealade kontrolli.
+- J6 tootmis-BOM-is on U6 märgitud `MAX16150AUT+T`, samal ajal kui Fusioni R4 failis on `MAX16150BUT+T`. Enne uut tellimust kontrollida tegelikku detaili ja ühtlustada BOM.
+- 3 × AA patareidega toitelahenduse polaarsus- ja lühisekaitse ning väljalülitatud oleku voolutarve tuleb prototüübil eraldi üle kontrollida.
+
+## Repositooriumi struktuur
+
+| Kaust | Sisu |
 |---|---|
-| `firmware/` | PlatformIO ESP32 projekt, `src`, põhi-README, testid, GPIO tabel ja kasutusjuhend |
-| `hardware/J6_KiCad/` | 44×88 mm tellitud neljakihilise plaadi lähtefailid ja algne tootmiskomplekt; 27 TP |
-| `hardware/J6_Fusion_R4/` | Viieleheline loetav skeem ja selle juurde J6 paigutusest uuesti koostatud Fusion/EAGLE plaat |
-| `enclosure/J6_R2/` | Viimane ümardatud 48×92×18 mm korpus, STEP/STL, klõpsuluku testid, CadQuery lähtekood |
+| `firmware/` | PlatformIO projekt, lähtekood, testid ja püsivara kasutusjuhend |
+| `hardware/J6_KiCad/` | KiCadi J6 lähtefailid, tootmisfailid, BOM/CPL ja mõõtepunktid |
+| `hardware/J6_Fusion_R4/` | J6 viieleheline Fusion/EAGLE skeem ja plaadifail |
+| `enclosure/J6_R2/` | Korpuse lähtekood, STEP/STL mudelid ja eelvaated |
+| `.github/workflows/` | GitHub Actionsi firmware build ja testid |
 
-Väike J5 plaat ja varasemad arendusvariandid ei kuulu aktiivsesse projekti. J6 tootmiskomplekt on külmutatud; R4 on dokumentatsiooni/Fusioni versioon. U6 hilisem BUT komponent on R4 skeemis, algses J6 BOM-is AUT. Ära telli uuesti ilma BOM-i üle vaatamata.
+## Ehitamine ja testimine
 
-## Katsetusjärjekord
+PlatformIO projekt asub kaustas `firmware/`. VS Code'is saab avada faili `DAB65.code-workspace` ja seejärel ehitada PlatformIO-ga. Käsurealt:
 
-1. Ava VS Code'is `DAB65.code-workspace` või ainult `firmware/` ning installi PlatformIO IDE. Build kontrollib kompileerimist; GitHub Actions teeb sama võimalusel automaatselt. Host-testid: `sh tests/run.sh` Linuxis või WSL-is; need ei vaja plaati.
-2. Enne USB-ga ühendamist kontrolli pingevabal plaadil jooted ja toiterööpad; järgi `hardware/J6_KiCad/PROTOTUUBI_KONTROLL.md`. Esmalt kasuta voolupiiratud toidet. Kontrolli EN/BOOT/UART, 5 V, 3,3 V ja 1,8 V.
-3. Laadi firmware üle USB-C. Serial Monitor 115200 baud. Kontrolli Si4684 käivitust ja SPI, siis nupu ja LED-i, jaamaotsingut, heli vaiksel tugevusel, püsiseadeid. BTL kõlariväljunditele ei tohi panna ostsilloskoobi maandusklambrit.
-4. Katseta seda patareitoitel, USB lahti, kontrolli automaatset väljalülitust ja standby voolutarvet. USB-only nupu käitumine võib erineda (vt firmware README).
-5. Testi tuttavat võrku, WPS-i, AP seadistust, IP-numbrite vilgutamist ja 10 s Wi-Fi mälu resetti. Kontrolli Wi-Fi võimalikku mõju DAB tundlikkusele. Ära avalda päris võrkude paroole ega toorflash'i dump'e GitHubis.
-6. Prindi esmalt väikesed klõpsuluku proovikehad, seejärel korpus ja kaas. Kontrolli sobivust päris kõlari ja plaadiga.
+```powershell
+pio run -d firmware
+```
 
-### Kontrollide seis
-C++ mock-testid läbitud; ESP32 kompileerimist ega füüsilist plaati ei saanud siin testida. GitHubi workflow ei ole veel käivitatud. J6 KiCadi DRC/ERC originaalraportid kaasas (koos ignoreeritud reeglitega). R4 Fusioni paaril kontrollitud XML ja netiloogika, J6 paigutus/rajad ning KiCadi EAGLE-tagasiimport; Fusioni sisemised kontrollid jäävad kasutajale. Kõik tootmisfailid säilitatud sellisena, nagu need valmistati.
+Linuxis või WSL-is saab käivitada C++ mock-testid:
+
+```sh
+cd firmware
+sh tests/run.sh
+```
+
+Testid ja kompileerimine ei asenda füüsilise plaadi toite-, RF-, heli-, Wi-Fi- ega korpuse sobivuse katseid. Enne plaadi ühendamist tuleb järgida [prototüübi kontrollnimekirja](hardware/J6_KiCad/PROTOTUUBI_KONTROLL.md).
 
 ## Päritolu ja litsents
 
-Originaal: Sjef Verhoeven (PE5PVB), SI4684-DAB-Receiver, GNU GPLv3 (või uuem vastavalt originaali README-le). Originaalse Si4684 ROM patch'i ja firmware image'i baitide SHA256 vastab kasutatud originaalprojekti ZIP-snapshot'ile. Originaalse Git commit'i ID pole ZIP-ist teada. GitHubi fork säilitab tegeliku upstream ajaloo. Si4684 eraldi binaarandmetel võivad olla tootja litsentsitingimused; enne avaldamist kontrollige nende edasiandmise õigusi. Meie host-koodi GPL litsents on `firmware/LICENSE`. Ärge muutke upstreami päritolumärgiseid.
+Projekt põhineb Sjef Verhoeveni (PE5PVB) [SI4684-DAB-Receiver](https://github.com/PE5PVB/SI4684-DAB-Receiver) lähtekoodil. Algse projekti päritolu- ja litsentsiteated tuleb säilitada; tuletatud tarkvara litsentsitingimused on kirjas kaustas `firmware/`. Si4684 püsivara binaarandmetel võivad olla eraldi tootja tingimused.
