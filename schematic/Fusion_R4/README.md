@@ -1,5 +1,7 @@
 # DAB65 J6 — loetav R4 (Fusion Electronics / EAGLE XML)
 
+PNG- ja SVG-vormingus lehevaated on failides `leht_01`…`leht_05`. Kõik viis lehte on repositooriumi [skeemide ülevaates](../README.md) järjestikku.
+
 ## Plaat ja failid
 
 J6 on aktiivne plaadiversioon: 44 × 88 mm, neli kihti ja 19 mm kõlariava. R4 tähistab skeemi ja plaadivaate parandust, mitte uut füüsilist plaadirevisjoni.
@@ -12,7 +14,7 @@ Fusion Electronicsi projekti tuleb importida `DAB65_J6_R4.sch` ja `DAB65_J6_R4.b
 - Neljakihilise plaadi kihtide vasted: 1, 2, 15 ja 16.
 - Skeemilehed: 01 RF/DAB, 02 ESP32, 03 USB-C, 04 heli ja 05 toited.
 - Eelvaated `leht_01`…`leht_05` pärinevad R3 joonistest; R4 skeemivaade on nähtavalt sama ja jalajälgede metaandmed on uuendatud.
-- Mõõtepunktide numbrid, trükkplaadi siiditrükitähised ja kirjeldused on failis `testpoints.csv`; asukohakaart on KiCadi J6 dokumentatsioonis.
+- Mõõtepunktide numbrid, trükkplaadi siiditrükitähised ja kirjeldused on failis `testpoints.csv`; asukohakaart ja käivituskontroll on [KiCadi J6 dokumentatsioonis](../../hardware/J6_KiCad/PROTOTUUBI_KONTROLL.md).
 
 ## U6 komponent ja BOM
 
@@ -33,4 +35,4 @@ Ahela netinimed ja paigutus on kontrollitud J6 järgi. KiCadi EAGLE-importija lu
 
 Fusioni valuala algoritm, antenni keepout'i käsitlus ning tootmis- ja jooteavade tõlgendus võivad KiCadist erineda. USB-pesa piklikud metalliseeritud avad on Fusioni failis säilitatud slot-kujul.
 
-**Tootmisetalon on muutmata J6 KiCadi plaat ja tellitud J6 Gerberid** (`../J6_KiCad/manufacturing/`). Fusioni failid on mõeldud edasiseks redigeerimiseks ja mõõtmiste dokumenteerimiseks. Enne Fusioni failidest uute Gerberite tegemist tuleb kontrollida kõik kihid ja avad, antenni keepout ning Fusioni Consistency Check.
+**Tootmisetalon on muutmata J6 KiCadi plaat ja tellitud J6 Gerberid** (`../../hardware/J6_KiCad/manufacturing/`). Fusioni failid on mõeldud edasiseks redigeerimiseks ja mõõtmiste dokumenteerimiseks. Enne Fusioni failidest uute Gerberite tegemist tuleb kontrollida kõik kihid ja avad, antenni keepout ning Fusioni Consistency Check.

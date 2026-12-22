@@ -51,8 +51,8 @@ See repositoorium koondab J6 riistvara, püsivara, korpuse ning ehituse ja kontr
 | Kaust | Sisu |
 |---|---|
 | `firmware/` | PlatformIO projekt, lähtekood, testid ja püsivara kasutusjuhend |
-| `hardware/J6_KiCad/` | KiCadi J6 lähtefailid, tootmisfailid, BOM/CPL ning [mõõtepunktide kaart ja tabel](hardware/J6_KiCad/PROTOTUUBI_KONTROLL.md) |
-| `hardware/J6_Fusion_R4/` | J6 viieleheline Fusion/EAGLE skeem ja plaadifail |
+| `schematic/` | KiCadi ja Fusioni skeemiprojektid; [Fusioni skeemilehed PNG-vormingus](schematic/README.md) |
+| `hardware/J6_KiCad/` | J6 tootmisfailid, BOM/CPL ning [mõõtepunktide kaart ja tabel](hardware/J6_KiCad/PROTOTUUBI_KONTROLL.md) |
 | `enclosure/J6_R2/` | Korpuse lähtekood, STEP/STL mudelid ja eelvaated |
 | `.github/workflows/` | GitHub Actionsi firmware build ja testid |
 

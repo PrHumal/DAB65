@@ -2,11 +2,11 @@
 
 ## Failid
 
-- KiCadi skeem ja trükkplaat: `DAB65.kicad_sch` ja `DAB65.kicad_pcb`; kohalikud teegid `DAB65.pretty`, `DAB65.kicad_sym` ja teegitabelid.
-- Säilitatud J5 skeemi ühendusloogika, Si4684 SPI, ESP32-WROOM-32E ja USB-C programmeerimisahel.
+- KiCadi redigeeritav skeem ja trükkplaat, kohalikud teegid ning projektifailid asuvad kaustas [`../../schematic/KiCad/`](../../schematic/KiCad/).
+- Skeemis on säilitatud J5 ühendusloogika, Si4684 SPI, ESP32-WROOM-32E ja USB-C programmeerimisahel.
 - `mechanical_original_reference/` sisaldab STEP-koostu (korpus, kaas, kest ja tegelike avadega PCB), STL- ja DXF-faile.
 - `manufacturing/` sisaldab Gerbereid, PTH/NPTH-puurfaile, JLCPCB BOM-i ja CPL-i ning eraldi käsitsi joodetavate komponentide BOM-i.
-- `preview/` sisaldab PCB vaateid; `checks/` sisaldab DRC, ERC ja radade statistikat.
+- `preview/` sisaldab PCB vaateid ja mõõtepunktide kaarti; `checks/` sisaldab tellitud plaadiversiooni DRC-, ERC- ja radade statistikat.
 - `PROTOTUUBI_KONTROLL.md` sisaldab 27 mõõtepunkti kaarti, tähiste tabelit ja käivituskontrolli; tabeli lähtefail on `testpoints.csv`.
 
 ## J6 mõõdud ja paigutus

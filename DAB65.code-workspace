@@ -2,6 +2,7 @@
   "folders": [
     {"name": "DAB65 Firmware (PlatformIO)", "path": "firmware"},
     {"name": "DAB65 Hardware", "path": "hardware"},
+    {"name": "DAB65 Schematics", "path": "schematic"},
     {"name": "DAB65 Enclosure", "path": "enclosure"}
   ],
   "settings": {
