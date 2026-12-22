@@ -12,7 +12,7 @@ Fusion Electronicsi projekti tuleb importida `DAB65_J6_R4.sch` ja `DAB65_J6_R4.b
 - Neljakihilise plaadi kihtide vasted: 1, 2, 15 ja 16.
 - Skeemilehed: 01 RF/DAB, 02 ESP32, 03 USB-C, 04 heli ja 05 toited.
 - Eelvaated `leht_01`…`leht_05` pärinevad R3 joonistest; R4 skeemivaade on nähtavalt sama ja jalajälgede metaandmed on uuendatud.
-- Täpsed mõõtepunktid on loetletud failis `testpoints.csv`.
+- Mõõtepunktide numbrid, trükkplaadi siiditrükitähised ja kirjeldused on failis `testpoints.csv`; asukohakaart on KiCadi J6 dokumentatsioonis.
 
 ## U6 komponent ja BOM
 
