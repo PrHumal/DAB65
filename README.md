@@ -32,6 +32,8 @@ See repositoorium koondab J6 riistvara, püsivara, korpuse ning ehituse ja kontr
 - Lisati klõpsuluku proovikehad, eelvaated ja võrgusilma kontrolli tulemused.
 - Korpus on CAD-mudel; tegelikku sobivust plaadi, kõlari, nupu ja juhtmega tuleb füüsilisel prototüübil kontrollida.
 
+![DAB65 korpuse vaade kõlari poolelt](enclosure/J6_R2/case_speaker_up.png)
+
 ## Kontrollide seis ja piirangud
 
 - ESP32 PlatformIO build kontrolliti kohapeal PlatformIO Core 6.1.18 ja `espressif32` 6.10.0-ga: **läbitud**.
