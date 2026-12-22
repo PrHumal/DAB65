@@ -32,7 +32,7 @@ See repositoorium koondab J6 riistvara, püsivara, korpuse ning ehituse ja kontr
 - Lisati klõpsuluku proovikehad, eelvaated ja võrgusilma kontrolli tulemused.
 - Korpus on CAD-mudel; tegelikku sobivust plaadi, kõlari, nupu ja juhtmega tuleb füüsilisel prototüübil kontrollida.
 
-![DAB65 korpuse vaade kõlari poolelt](enclosure/J6_R2/case_speaker_up.png)
+![DAB65 korpuse vaade kõlari poolelt](enclosure/J6_R2/DAB65_korpuse_vaade.png)
 
 ## Kontrollide seis ja piirangud
 
