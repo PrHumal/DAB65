@@ -1,10 +1,9 @@
 # DAB+ J6 — prototüübi mõõtepunktid
 
-Kõik 27 mõõtepunkti asuvad komponentide poolel (F.Cu). Plaadi siiditrükis on mõõtepunkti kõrval selle tähis; alloleval pildil olev TP-number seob mõõtekoha tabeli kirjeldusega. Tähised vastavad tootmis-Gerberi kihile `manufacturing/gerber/DAB65-F_Silkscreen.gto`.
+Kõik 27 mõõtepunkti asuvad komponentide poolel. Plaadi siiditrükis on mõõtepunkti kõrval selle tähis; alloleval pildil olev TP-number seob mõõtekoha tabeli kirjeldusega. Tähised vastavad tootmis-Gerberi kihile `manufacturing/gerber/DAB65-F_Silkscreen.gto`.
 
 ![Mõõtepunktide asukohad J6 plaadil; numbrid viitavad allolevale tabelile, tähised pärinevad siiditrükist](preview/DAB65_J6_testpoints.png)
 
-Mõõtmiseks eemalda kaas. TP01, TP24 ja TP27 on GND mõõtepunktid, millele saab paigaldada üheviigulise 2,54 mm pistiku. Need pistikud joodetakse käsitsi (BOM-is C81276); ülejäänud mõõtepunktid ei vaja lisakomponenti. Kui pistiku kõrgus korpusesse ei mahu, kasuta lühikest testviiku või jooda mõõtejuhe.
 
 | Number | Tähis | Kirjeldus |
 |---|---|---|
