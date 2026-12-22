@@ -1,6 +1,6 @@
-# DAB65 — ekraanita DAB+ raadio, Wi-Fi, WPS ja IP-numbrite LED-näit
+# DAB65 — ekraanita DAB+ raadio, Wi-Fi, WPS ja IP-aadressi LED-näit
 
-DAB65 J6 plaadile (loetav Fusioni skeem R4) (ESP32-WROOM-32E-N4, Si4684-A10, MAX16150BUT+T, PAM8302). Põhineb eelmise ekraanita versiooni koodil. FM-i, ekraani, pilditöötlust, LittleFS-i ja I2C-helitugevuse regulaatorit ei kasutata. Wi-Fi on käivitamisel väljas.
+Tarkvara on mõeldud DAB65 J6 plaadile, mille loetav Fusioni skeem on R4. Riistvara: ESP32-WROOM-32E-N4, Si4684-A10, MAX16150BUT+T ja PAM8302. Lähtekood põhineb varasemal ekraanita versioonil. FM-i, ekraani, pilditöötlust, LittleFS-i ega I2C-helitugevuse regulaatorit ei kasutata. Wi-Fi on käivitamisel väljas.
 
 ## Üks nupp
 
@@ -21,7 +21,7 @@ DAB65 J6 plaadile (loetav Fusioni skeem R4) (ESP32-WROOM-32E-N4, Si4684-A10, MAX
 ## Wi-Fi ühendamise loogika
 
 1. Tee kaks lühikest nupuvajutust. Raadio otsib salvestatud ja nähtavaid 2,4 GHz võrke ning proovib neid signaalitugevuse järjekorras (max 8 võrku; ühenduskatse 12 s võrgu kohta).
-2. Kui ühtegi tuttavat võrku pole leida või nendega ühendamine ebaõnnestub, proovib raadio **WPS PBC** (Push Button Configuration), kuni 25 sekundit. Vajuta oma ruuteri WPS nuppu enne raadio topeltvajutust või selle aja jooksul. PIN-meetodit ei kasutata. Kui WPS-i kaudu saadakse sobiv ühe AP andmestik, ühendutakse võrguga ja salvestatakse andmed alles õnnestunud ühenduse ning IP saamise järel. Mitme WPS-credential'i puhul ei valita neid pimesi.
+2. Kui tuttavaid võrke ei leita või nendega ühendamine ebaõnnestub, proovib raadio kuni 25 sekundit **WPS PBC-d** (Push Button Configuration). Vajuta ruuteri WPS-nuppu enne raadio topeltvajutust või selle aja jooksul. PIN-meetodit ei kasutata. Sobiva ühe AP andmestiku korral ühendutakse võrguga ning andmed salvestatakse alles pärast edukat ühendamist ja IP-aadressi saamist. Mitme WPS-i mandaadi vahel ei valita pimesi.
 3. Kui WPS pole kasutatav või ebaõnnestub, loob raadio paroolita Wi-Fi tugijaama nimega **dab65-xxxxxx** (xxxxxx on seadme MAC-i lõpu kuus kuueteistkümnendsüsteemi märki). Tugijaam on korraga ainult ühele kliendile ja sulgub 5 minuti pärast.
 4. Ühenda telefon/arvuti selle võrguga, jää sellesse võrku ka siis, kui telefon ütleb, et Internet puudub. Ava brauseris **http://192.168.4.1/**. Captive DNS võib aidata seadistuslehte avada, aga käsitsi IP-d sisestades töötab see ka ilma automaatse hüpikaknaga.
 5. Sisesta SSID ja WPA/WPA2-Personal parool. Kui võrk on tõesti avatud, jäta parool tühjaks. Salvesta soovi korral mitu võrku; samanimelise võrgu salvestamine uuendab parooli. Lehel näidatakse ainult salvestatud võrgunimesid ja saab üksikuid võrke unustada.
@@ -96,7 +96,7 @@ Monitori käsud (newline):
 - `wifistatus` – Wi-Fi olek ja salvestatud võrkude arv.
 - `ipblink` – korda IP viimase okteti näitu.
 
-USB-toide üksi võib hoida BUTTON-i pidevalt HIGH; sel juhul kasuta monitori käske või tee katse normaalse patareitoitega. USB-C ühendatuna võib 5 V alles jääda MAX16150 väljalülituse järel. Siis läheb raadio tarkvaralisse ooterežiimi (Si4684 resetis, LED ja võimendi väljas, Wi-Fi väljas), mitte deep sleep'i. Õige patareirežiimi ootevoolu mõõda USB lahti.
+Ainult USB-toitel võib BUTTON jääda pidevalt HIGH-tasemele; sel juhul kasuta monitori käske või tee katse tavapärase patareitoitega. USB-C ühendatuna võib 5 V jääda alles ka pärast MAX16150 väljalülitust. Raadio läheb siis tarkvaralisse ooterežiimi (Si4684 resetis, LED ja võimendi väljas, Wi-Fi väljas), mitte sügavasse unerežiimi. Patareirežiimi ootevoolu mõõtmiseks eemalda USB.
 
 Muudetavad konstandid `src/config.h`; Wi-Fi püsiseaded on eraldi `dabwifi` NVS namespace'is, raadiojaam/helitugevus/taimer `dab65` namespace'is. 3×AA patareide esialgne hoiatuslävi 3,15 V, arvutus kalibreerimata ADC järgi; mõõda multimeetriga. Wi-Fi võib DAB vastuvõttu häirida ja voolutarvet suurendada, kontrolli prototüübil.
 
@@ -104,7 +104,7 @@ Muudetavad konstandid `src/config.h`; Wi-Fi püsiseaded on eraldi `dabwifi` NVS 
 
 `tests/run.sh` käivitab C++11 host-testid, sh terve rakenduse mock SPI ja NVS-iga ning Wi-Fi/WPS/HTTP sündmused mock-teekidega. `test_results.txt` sisaldab selle versiooni tulemusi. Testid katavad debounce'i, topeltvajutuse eristamist, 10 s käivitusvajutust (USB-only ekslik HIGH ei kustuta), helitugevust, sagedusotsingut, sama jaama taastamist, Wi-Fi andmete eraldi kustutamist, tuttava võrgu eelistamist, WPS-i õnnestumist ja aegumist, AP fallback'i, 5 min piirangut, veebivormi kontrolli ja IP LED-näitu.
 
-**Päris Xtensa/ESP32 kompilaatorit, PlatformIO pakette ega füüsilist prototüüpi selles keskkonnas polnud.** Paketis on lähtekood, mitte kontrollitud .bin. WPS ja Wi-Fi sündmused on simuleeritud, mitte testitud päris ruuteritega. Kompileeri PlatformIO-s ja kontrolli toitepingeid, nuppu, LED-i, Wi-Fi RF, WPS, DAB signaalilukku ja tegelikku väljalülitumist. Mõne ruuteri WPS või turvarežiim ei pruugi ühilduda; käsitsi seadistus jääb varulahenduseks. Wi-Fi raadio toetab 2,4 GHz võrguga ühendamist, mitte 5 GHz; ei toetata WPA-Enterprise'i, veebipõhise sisselogimisega võrke ega peidetud SSID automaatset avastamist.
+Püsivara on kompileeritud PlatformIO Core 6.1.18 ja `espressif32` 6.10.0-ga ESP32 `esp32dev` plaadile. Paketis on lähtekood, mitte kompileeritud `.bin`-fail. WPS-i ja Wi-Fi sündmused on simuleeritud, mitte päris ruuteritega katsetatud. Füüsilisel prototüübil tuleb kontrollida toitepingeid, nuppu, LED-i, Wi-Fi raadiosidet, WPS-i, DAB-signaalilukku ja tegelikku väljalülitumist. Mõne ruuteri WPS või turvarežiim ei pruugi ühilduda; käsitsi seadistus jääb varulahenduseks. Wi-Fi toetab ühendamist 2,4 GHz võrkudega, mitte 5 GHz võrkudega. WPA-Enterprise'i, veebipõhise sisselogimisega võrke ega peidetud SSID automaatset avastamist ei toetata.
 
 ## Algallikad
 

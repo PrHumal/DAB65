@@ -1,12 +1,36 @@
-# DAB65 J6 – loetav R4 (Fusion Electronics / EAGLE XML)
+# DAB65 J6 — loetav R4 (Fusion Electronics / EAGLE XML)
 
-**Aktiivne plaat on J6, 44 × 88 mm, 4 kihti, 19 mm kõlariava.** R4 tähistab skeemi/plaadivaate parandust, mitte uut füüsilist plaadirevisjoni.
+## Plaat ja failid
 
-Impordi `DAB65_J6_R4.sch` ja `DAB65_J6_R4.brd` samasse Fusion Electronicsi projekti. Varasemat väiksemat plaati pole selles aktiivses paketis. R3 viie lehe kujundus, juhtmed, GND tingmärgid, lehtede järjekord ning SW1 sümbol on säilitatud. Skeemi jalajäljed on nüüd suurema J6 plaadi järgi. Kõik 27 TP asuvad komponentide poolel: 24 × 1,5/0,6 mm, kolm GND pinni × 1,7/1,0 mm. ESP32 12 termilise ava puur on 0,3 mm. Raja läbiviigud on 0,3 mm ja välismõõt 0,5 või 0,6 mm. Neljakihilise plaadi kihtide vasted on 1, 2, 15, 16.
+J6 on aktiivne plaadiversioon: 44 × 88 mm, neli kihti ja 19 mm kõlariava. R4 tähistab skeemi ja plaadivaate parandust, mitte uut füüsilist plaadirevisjoni.
 
-Lehed: 01 RF/DAB, 02 ESP32, 03 USB-C, 04 heli, 05 toited. Eelvaated leht_01…05 on R3 joonistest, mis on R4-s nähtavalt samad; jalajälgede metaandmed on uuendatud. Täpsed mõõtepunktid `testpoints.csv`.
+Fusion Electronicsi projekti tuleb importida `DAB65_J6_R4.sch` ja `DAB65_J6_R4.brd`. Aktiivses paketis varasemat väiksemat plaati pole. Säilitatud on R3 viie lehe kujundus, juhtmed, GND tingmärgid, lehtede järjekord ja SW1 sümbol. Skeemi jalajäljed on kohandatud suurema J6 plaadi järgi.
 
-U6 skeemis ja Fusioni plaadifailis: MAX16150BUT+T (kasutaja hilisem komponentide asendus). Algne tellimiskomplekt ja KiCadi J6 lähtefailid säilitavad tellimishetke MAX16150AUT+T märgistuse, et mitte muuta originaalse tellimuse dokumentatsiooni. Uut tellimust kavandades kontrolli tegelikku U6 komponenti, BOM-i koodi, viiteaegu ja elektroonikat. Ärge kombineerige uut skeemi ja algse tellimuse BOM-i automaatselt.
+- Kõik 27 testpunkti paiknevad komponentide poolel: 24 mõõtu 1,5/0,6 mm ja kolm GND-punkti mõõtu 1,7/1,0 mm.
+- ESP32 12 termilise ava puur: 0,3 mm.
+- Raja läbiviikude puur: 0,3 mm; välismõõt 0,5 või 0,6 mm.
+- Neljakihilise plaadi kihtide vasted: 1, 2, 15 ja 16.
+- Skeemilehed: 01 RF/DAB, 02 ESP32, 03 USB-C, 04 heli ja 05 toited.
+- Eelvaated `leht_01`…`leht_05` pärinevad R3 joonistest; R4 skeemivaade on nähtavalt sama ja jalajälgede metaandmed on uuendatud.
+- Täpsed mõõtepunktid on loetletud failis `testpoints.csv`.
 
-## Kontroll
-`verification.txt`: 135 komponendi/ava paigutust, 433 padja/ava keskpunkti (sh korduvate padjanumbrite ja mehaaniliste avade käsitlus), 368 Fusioni neti-padja ühendust, 345 eri ühendatud KiCadi padjanime, 1452 rajalõiku, 186 rajastamise läbiviiku ning üks GND valguala. Ahela netinimed ja paigutus kontrollitud J6 järgi. KiCadi EAGLE-importija luges neljakihilise faili edukalt tagasi. Fusioni enda Consistency Check, ERC, DRC ega valualade lõplik repour ei ole siinses keskkonnas käivitatud. Fusioni valuala algoritm, antenni keepout'i käsitlus ja tootmisavade/jooteavade tõlgendus võivad erineda; USB pesa piklikud metalliseeritud avad on säilitatud Fusioni paketi slot-kujul. **Tootmisetalon on muutmata J6 KiCadi plaat ja tellitud J6 Gerberid** (`../J6_KiCad/manufacturing/`). Fusioni failid on edasiseks redigeerimiseks ja mõõtmiste dokumentatsiooniks; enne nendest uute Gerberite tegemist kontrolli Fusionis kõiki kihte, avasid, antenna keepout'i ja Consistency Check'i.
+## U6 komponent ja BOM
+
+Fusioni skeemis ja plaadifailis on U6 tähis `MAX16150BUT+T`. See on hilisem komponentide valik. Algne tellimiskomplekt ja KiCadi J6 lähtefailid säilitavad tellimishetke tähise `MAX16150AUT+T`, et algse tellimuse dokumentatsiooni mitte muuta.
+
+Enne uut tellimust tuleb kontrollida tegelikku U6 komponenti, BOM-i koodi, viiteaegu ja elektroonikat. Uut skeemi ja algse tellimuse BOM-i ei tohi automaatselt kombineerida.
+
+## Kontroll ja kasutuspiirangud
+
+`verification.txt` sisaldab järgmisi kontrollitud arve:
+
+- 135 komponendi/ava paigutust.
+- 433 padja/ava keskpunkti, sealhulgas korduvate padjanumbrite ja mehaaniliste avade käsitlus.
+- 368 Fusioni neti-padja ühendust ja 345 eri ühendatud KiCadi padjanime.
+- 1452 rajalõiku, 186 rajastamise läbiviiku ning üks GND valguala.
+
+Ahela netinimed ja paigutus on kontrollitud J6 järgi. KiCadi EAGLE-importija luges neljakihilise faili edukalt tagasi. Fusioni enda Consistency Check'i, ERC-d, DRC-d ega valualade lõplikku ümberarvutust pole käivitatud.
+
+Fusioni valuala algoritm, antenni keepout'i käsitlus ning tootmis- ja jooteavade tõlgendus võivad KiCadist erineda. USB-pesa piklikud metalliseeritud avad on Fusioni failis säilitatud slot-kujul.
+
+**Tootmisetalon on muutmata J6 KiCadi plaat ja tellitud J6 Gerberid** (`../J6_KiCad/manufacturing/`). Fusioni failid on mõeldud edasiseks redigeerimiseks ja mõõtmiste dokumenteerimiseks. Enne Fusioni failidest uute Gerberite tegemist tuleb kontrollida kõik kihid ja avad, antenni keepout ning Fusioni Consistency Check.
